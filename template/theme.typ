@@ -1,0 +1,7 @@
+#let math_color = rgb("#8f3f71")
+#let numbering_color = rgb("#b57614")
+#let link_color = rgb("#076678")
+#let raw_color = rgb("#af3a03")
+#let text_color = rgb("#3c3836")
+#let page_background = rgb("#f5eeda")
+#let border_color = rgb("#bdae93")
