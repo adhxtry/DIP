@@ -1,10 +1,5 @@
 # Digital Image Processing (E9-241) — Assignment 1
 
-**Student:** Adheesh Trivedi  
-**Report:** `asg1.pdf`
-
----
-
 ## Directory Contents
 
 - `asg1.pdf`: Final assignment report containing derivations, results, and analysis.
@@ -19,9 +14,11 @@
 
 ## Environment Setup and Execution
 
-This project uses `uv` for dependency and Python version management.
+This project uses [`uv`](https://github.com/astral-sh/uv) for dependency and Python version management.
 
 ### 1. Setup Environment
+
+Please make sure you have `uv` installed.
 
 From this directory, run:
 
@@ -33,33 +30,4 @@ This will automatically create a virtual environment (`.venv`) with Python 3.13 
 
 ### 2. Run Notebooks
 
-- **Jupyter Notebook / Lab:**
-  ```bash
-  uv run jupyter notebook
-  # or
-  uv run jupyter lab
-  ```
-- **VS Code:** Open the folder and select the `.venv (Python 3.13)` interpreter as the notebook kernel.
-
----
-
-## Packaging for Submission
-
-To create a clean submission archive excluding `.venv`:
-
-- **Using the packaging script:**
-  ```bash
-  python package.py
-  # or
-  uv run python package.py
-  ```
-
-- **Windows (PowerShell):**
-  ```powershell
-  Compress-Archive -Path asg1.pdf, problem1.ipynb, problem2-3.ipynb, problem4.ipynb, images, figs, pyproject.toml, uv.lock, .python-version, README.md -DestinationPath asg1_submission.zip -Force
-  ```
-
-- **Linux / macOS:**
-  ```bash
-  zip -r asg1_submission.zip asg1.pdf problem1.ipynb problem2-3.ipynb problem4.ipynb images figs pyproject.toml uv.lock .python-version README.md
-  ```
+**VS Code:** Open the folder and select the `.venv (Python 3.13)` interpreter as the notebook kernel.

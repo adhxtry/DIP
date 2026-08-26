@@ -10,7 +10,6 @@ INCLUDED_ITEMS = [
     "problem2-3.ipynb",
     "problem4.ipynb",
     "images",
-    "figs",
     "pyproject.toml",
     "uv.lock",
     ".python-version",
