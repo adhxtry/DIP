@@ -14,9 +14,9 @@
 
 ## Environment Setup and Execution
 
-This project uses [`uv`](https://github.com/astral-sh/uv) for dependency and Python version management.
-
 ### 1. Setup Environment
+
+#### Using `uv` (Recommended)
 
 Please make sure you have `uv` installed.
 
@@ -28,6 +28,18 @@ uv sync
 
 This will automatically create a virtual environment (`.venv`) with Python 3.13 and install all dependencies (`numpy`, `matplotlib`, `opencv-python`, `ipykernel`).
 
+#### Using `pip`
+
+If you prefer to use `pip`, please ensure you have Python 3.13 installed.
+
+Then create the environment and install dependencies:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # On Windows use `.venv\Scripts\activate.ps1`
+pip install -r requirements.txt
+```
+
 ### 2. Run Notebooks
 
-**VS Code:** Open the folder and select the `.venv (Python 3.13)` interpreter as the notebook kernel.
+To run the notebooks, ensure you are in the virtual environment that has the required dependencies installed.

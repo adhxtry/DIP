@@ -1,11 +1,12 @@
 from pathlib import Path
 import zipfile
 
-OUTPUT_ZIP = Path("asg1_submission.zip")
+OUTPUT_ZIP = Path("Adheesh-Trivedi-Lab1-DIP.zip")
 CURRENT_DIR = Path(__file__).resolve().parent
 
 INCLUDED_ITEMS = [
     "asg1.pdf",
+    "requirements.txt",
     "problem1.ipynb",
     "problem2-3.ipynb",
     "problem4.ipynb",
@@ -27,13 +28,13 @@ def create_zip():
 
             if item_path.is_file():
                 zipf.write(item_path, arcname=item_name)
-                print(f"  Added file: {item_name}")
+                print(f"\tAdded file: {item_name}")
             elif item_path.is_dir():
                 for file_path in item_path.rglob("*"):
                     if file_path.is_file() and not file_path.name.startswith("."):
                         arcname = file_path.relative_to(CURRENT_DIR)
                         zipf.write(file_path, arcname=str(arcname))
-                        print(f"  Added file: {arcname}")
+                        print(f"\tAdded file: {arcname}")
 
     print(f"\nSuccessfully generated {OUTPUT_ZIP.name} ({OUTPUT_ZIP.stat().st_size / (1024 * 1024):.2f} MB)")
 
