@@ -1,14 +1,15 @@
-# Digital Image Processing (E9-241) — Assignment 1
+# Digital Image Processing (E9-241) — Assignment 2
 
 ## Directory Contents
 
-- `asg1.pdf`: Final assignment report containing derivations, results, and analysis.
-- `problem1.ipynb`: Problem 1 (RGB to YCbCr conversion, channel variance, 4:2:0 subsampling, and artifact analysis).
-- `problem2-3.ipynb`: Problems 2 & 3 (Histogram computation, statistical moments, 6-bit quantization via bin aggregation, Otsu's binarization, inversion proof, and +20 offset clipping analysis).
-- `problem4.ipynb`: Problem 4 (Two-pass 8-connected component labeling and largest character highlighting in red over the original image).
-- `images/`: Input images (`fabric.png`, `coins.png`, `quote.png`).
-- `figs/`: Generated output figures.
+- `asg2.typ`: Typst source file for the assignment report containing derivations, results, and analysis.
+- `asg2.pdf`: Compiled assignment report.
+- `problem1.ipynb`: Problem 1 (Histogram equalization on 8-bit and 4-bit images, histogram specification/matching between image pairs, and color image equalization in HSV color space).
+- `problem2.ipynb`: Problem 2 (Convolution and filter separability: 2D Gaussian kernel construction, rank-1 separability proof, separable convolution runtime comparison, and unsharp masking).
+- `images/`: Input images (`low_contrast.bmp`, `image1.bmp`, `image2.bmp`, `peppers.png`, `peppers_color.png`).
+- `figs/`: Generated output plots.
 - `pyproject.toml`, `uv.lock`, `.python-version`: `uv` environment configuration files.
+- `requirements.txt`: Python package requirements for pip installations.
 
 ---
 
