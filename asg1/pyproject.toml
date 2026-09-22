@@ -1,7 +1,7 @@
 [project]
-name = "dip-asg"
+name = "dip-asg-1"
 version = "0.1.0"
-description = "Solutions to assignments for E9-241 Digital Image Processing course at IISc"
+description = "Solutions to assignment 1 for E9-241 Digital Image Processing course at IISc"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
