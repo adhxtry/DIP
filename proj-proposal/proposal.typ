@@ -39,8 +39,7 @@ and Intel and AMD are pursuing similar tools @pcworld2026.
 What games need is imagery that is small to store,
 cheap to keep in memory, and fast to read on demand,
 ideally one pixel at a time.
-This also helps reducing game size at distribution,
-if standardized.
+This also helps reducing game disk size.
 
 = Adventures in neural texture compression
 
