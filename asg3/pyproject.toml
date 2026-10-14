@@ -1,0 +1,12 @@
+[project]
+name = "dip-asg-2"
+version = "0.1.0"
+description = "Solutions to assignment 3 for E9-241 Digital Image Processing course at IISc"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5,<3.0",
+    "matplotlib>=3.9.0,<4.0",
+    "opencv-python>=5.0.0,<6.0",
+    "ipykernel>=7.3.0,<8.0",
+]
