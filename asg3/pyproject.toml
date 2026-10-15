@@ -1,5 +1,5 @@
 [project]
-name = "dip-asg-2"
+name = "dip-asg-3"
 version = "0.1.0"
 description = "Solutions to assignment 3 for E9-241 Digital Image Processing course at IISc"
 readme = "README.md"
@@ -9,4 +9,5 @@ dependencies = [
     "matplotlib>=3.9.0,<4.0",
     "opencv-python>=5.0.0,<6.0",
     "ipykernel>=7.3.0,<8.0",
+    "ffmpy>=1.0.0",
 ]
