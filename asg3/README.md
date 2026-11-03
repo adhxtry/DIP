@@ -1,4 +1,4 @@
-# Digital Image Processing (E9-241) — Assignment 2
+# Digital Image Processing (E9-241) — Assignment 3
 
 ## Directory Contents
 
