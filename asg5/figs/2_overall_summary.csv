@@ -1,0 +1,4 @@
+Method,Test Accuracy,Macro F1
+Baseline,0.787,0.754677709032108
+Weighted Loss,0.81,0.7984432772832869
+Oversampling,0.81,0.8109144998779572

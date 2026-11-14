@@ -1,0 +1,11 @@
+Class,Baseline,Weighted Loss,Oversampling
+T-shirt/top,0.67,0.78,0.53
+Trouser,0.98,0.98,0.97
+Pullover,0.93,0.78,0.68
+Dress,0.85,0.83,0.82
+Coat,0.75,0.78,0.83
+Sandal,0.92,0.91,0.91
+Shirt,0.0,0.24,0.56
+Sneaker,0.92,0.88,0.88
+Bag,0.97,0.96,0.96
+Ankle boot,0.88,0.96,0.96

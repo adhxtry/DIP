@@ -1,0 +1,6 @@
+fashion_mnist_assignment_2026
+
+# ignore all python compiled files
+*.pyc
+__pycache__/
+*.pyo
